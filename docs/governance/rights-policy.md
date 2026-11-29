@@ -181,3 +181,22 @@ reference: they are not redistributed and a drawing must not be a trace of one.
 
 The pull-request template asks all of this explicitly. It is not paperwork — it is the only point
 at which anyone can still catch a problem cheaply.
+
+## Licence scope
+
+This note explains the MIT licence; it does not modify it.
+
+The MIT grant covers the code, the metadata and the icon drawings in this
+repository. It does not, and cannot, grant rights that are not ours to give:
+
+- Trademarks and trade dress. No icon in the released set reproduces a
+  third-party brand, and none may be added. If you use an icon in a way that
+  implies endorsement by a brand, that is on you, not on this licence.
+
+- Real people. No released icon depicts an identifiable person.
+
+- National and cultural symbols. Some jurisdictions regulate the depiction of
+  flags, coats of arms and similar marks. This licence does not override
+  those rules.
+
+See [cultural review](../cultural-review.md) for how naming and representation decisions are made.

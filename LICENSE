@@ -19,22 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope note (not a modification of the licence above)
-
-The MIT grant covers the code, the metadata and the icon drawings in this
-repository. It does not, and cannot, grant rights that are not ours to give:
-
-  * Trademarks and trade dress. No icon in the released set reproduces a
-    third-party brand, and none may be added. If you use an icon in a way that
-    implies endorsement by a brand, that is on you, not on this licence.
-
-  * Real people. No released icon depicts an identifiable person.
-
-  * National and cultural symbols. Some jurisdictions regulate the depiction of
-    flags, coats of arms and similar marks. This licence does not override
-    those rules.
-
-See docs/cultural-review.md for how naming and representation decisions are made.

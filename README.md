@@ -144,4 +144,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). New icons should extend the existing vis
 
 ## Licence
 
-[MIT](LICENSE), covering the code, metadata and original drawings in the release. Third-party trademarks remain the property of their owners.
+[MIT](LICENSE), covering the code, metadata and original drawings in the release. Third-party trademarks remain the property of their owners. See the [licence scope note](docs/governance/rights-policy.md#licence-scope) for what the grant cannot cover.

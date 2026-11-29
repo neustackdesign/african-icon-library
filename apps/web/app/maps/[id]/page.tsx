@@ -147,7 +147,13 @@ export default async function MapPage({ params }: Params) {
           </div>
           <p className="note">
             Region is the {SITE.name}’s own grouping for browsing.{' '}
-            <TrackedLink href={DOWNLOADS.maps} download event="release_download" target_="maps-zip" surface="map-page">
+            <TrackedLink
+              href={DOWNLOADS.maps}
+              download
+              event="release_download"
+              target_="maps-zip"
+              surface="map-page"
+            >
               Download all maps (.zip)
             </TrackedLink>
           </p>

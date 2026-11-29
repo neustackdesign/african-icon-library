@@ -7,6 +7,8 @@ import { campaignProperties } from '@/lib/analytics';
  * visitor navigates to an icon/map. GA4 Enhanced Measurement owns SPA
  * history pageviews; no manual page_view should be emitted here. */
 export function Analytics() {
-  useEffect(() => { campaignProperties(); }, []);
+  useEffect(() => {
+    campaignProperties();
+  }, []);
   return null;
 }

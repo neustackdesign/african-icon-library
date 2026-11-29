@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 
 import { Analytics } from '@/components/Analytics';
-import { AnalyticsConsent } from '@/components/AnalyticsConsent'
+import { AnalyticsConsent } from '@/components/AnalyticsConsent';
 import { SiteFooter } from '@/components/SiteFooter';
 import { SiteHeader } from '@/components/SiteHeader';
 import { DARK } from '@/lib/brand';
@@ -10,9 +10,10 @@ import { LIBRARY, SITE, plural } from '@/lib/site';
 
 import './globals.css';
 
-const GA_MEASUREMENT_ID = process.env.VERCEL_ENV === 'production'
-  ? process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim()
-  : undefined;
+const GA_MEASUREMENT_ID =
+  process.env.VERCEL_ENV === 'production'
+    ? process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim()
+    : undefined;
 
 // Design System v3: Geist at 400/500 for everything, Geist Mono for facts.
 // Self-hosted from app/fonts (OFL-1.1, see app/fonts/README.md) rather than
@@ -72,13 +73,14 @@ export const metadata: Metadata = {
     title: `${SITE.name} — icons for African life`,
     description: SITE.description,
   },
-  robots: process.env.VERCEL_ENV === 'production'
-    ? {
-        index: true,
-        follow: true,
-        googleBot: { index: true, follow: true, 'max-image-preview': 'large' },
-      }
-    : { index: false, follow: false },
+  robots:
+    process.env.VERCEL_ENV === 'production'
+      ? {
+          index: true,
+          follow: true,
+          googleBot: { index: true, follow: true, 'max-image-preview': 'large' },
+        }
+      : { index: false, follow: false },
   category: 'design',
 };
 

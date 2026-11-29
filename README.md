@@ -1,6 +1,25 @@
 # African Icon Library
 
-A free, open-source SVG icon library for African everyday life — starting with Nigeria.
+African Icon Library is a free, open-source SVG collection for everyday African visual references, starting with Nigeria. One canonical asset system supports web, Figma and npm distribution.
+
+[Architecture decision](docs/adr/001-canonical-assets.md) · [Continuous integration](https://github.com/neustackdesign/african-icon-library/actions)
+
+## Architecture
+
+```mermaid
+flowchart TD
+  A[Canonical icon SVGs] --> C[Validate assets and metadata]
+  B[Map sources and overrides] --> C
+  C --> D[Generate distribution assets]
+  D --> E[Website and ZIPs]
+  D --> F[React and npm packages]
+  D --> G[Figma plugin and Community builder]
+  D --> H[Verify generated output in CI]
+```
+
+**What works:** shared SVG and metadata contracts, deterministic map ingestion, generated components and distribution checks.
+
+**Current limits:** the release uses one regular icon weight; additional weights require new drawing and review. Map outlines preserve shape, not relative area or geographic scale. Cultural and cartographic choices require human review.
 
 **v0.3.0: 30 icons · 7 categories · 54 country maps · 24 px grid · regular weight · MIT licensed.**
 
